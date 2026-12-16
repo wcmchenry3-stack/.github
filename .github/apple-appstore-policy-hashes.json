@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-09-15",
+  "last_checked": "2026-12-16",
   "pages": {
     "review-guidelines": {
       "url": "https://developer.apple.com/app-store/review/guidelines/",
@@ -7,7 +7,7 @@
     },
     "upcoming-requirements": {
       "url": "https://developer.apple.com/news/upcoming-requirements/",
-      "sha256": "8d63fff11c8a759a176c9d53e075d1927f4e424ab2e297d263242ceb0e5b7743"
+      "sha256": "0bce063526bc59d9e3da3239e9ff71c7c2411a74a93eb82cd075c8518a104c14"
     }
   }
 }
